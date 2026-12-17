@@ -2,7 +2,7 @@
 
 Residential cleaning website for Omaha and the metro.
 
-Call [308-655-1822](tel:+13086551822) or email [k.92.eich@gmail.com](mailto:k.92.eich@gmail.com).
+Call [308-655-1822](tel:+13086551822) or email [kjklean308@gmail.com](mailto:kjklean308@gmail.com).
 
 ## What’s here
 
